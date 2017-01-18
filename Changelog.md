@@ -4,6 +4,7 @@
   *  [HTL: template variables resolution](https://github.com/DmytroTroynikov/aemtools/issues/7)
   *  [HTL: resolve iteration variables](https://github.com/DmytroTroynikov/aemtools/issues/6)
   *  [HTL: Filter out duplicate attributes](https://github.com/DmytroTroynikov/aemtools/issues/1)
+  *  [HTML: the tags arranged incorrectly after new line insertion](https://github.com/DmytroTroynikov/aemtools/issues/3)
 
 ### version 0.3.1
 
