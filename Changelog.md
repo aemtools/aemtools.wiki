@@ -3,6 +3,7 @@
 
   *  [HTML: Enchance Insertion handling](https://github.com/DmytroTroynikov/aemtools/issues/12)
   *  [HTL: update collections completion](https://github.com/DmytroTroynikov/aemtools/issues/16)
+  *  [HTL: completion don't work for option value](https://github.com/DmytroTroynikov/aemtools/issues/22)
 
 ### version 0.3.2
 
