@@ -5,6 +5,8 @@
   *  [HTL: update collections completion](https://github.com/DmytroTroynikov/aemtools/issues/16)
   *  [HTL: completion don't work for option value](https://github.com/DmytroTroynikov/aemtools/issues/22)
   *  [HTL: Brace matching](https://github.com/DmytroTroynikov/aemtools/issues/28)
+  *  [HTL: quick doc inside EL](https://github.com/DmytroTroynikov/aemtools/issues/8)
+  *  [HTL: navigate to action in EL](https://github.com/DmytroTroynikov/aemtools/issues/9)
 
 ### version 0.3.2
 
