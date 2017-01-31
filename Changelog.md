@@ -1,4 +1,8 @@
 
+### next
+
+  *  [HTL: template resolution](https://github.com/DmytroTroynikov/aemtools/issues/10)
+
 ### version 0.4
 
   *  [HTML: Enchance Insertion handling](https://github.com/DmytroTroynikov/aemtools/issues/12)
