@@ -2,6 +2,10 @@
 ### next
 
   *  [HTL: template resolution](https://github.com/DmytroTroynikov/aemtools/issues/10)
+  *  [HTL: wrong reference injection for array like access](https://github.com/DmytroTroynikov/aemtools/issues/47)
+  *  [HTL: variable names clash issue](https://github.com/DmytroTroynikov/aemtools/issues/42)
+  *  [HTL: incorrect reference resolution for `data-sly-list`](https://github.com/DmytroTroynikov/aemtools/issues/41)
+  *  [HTL: add icons for context objects](https://github.com/DmytroTroynikov/aemtools/issues/34)
 
 ### version 0.4
 
