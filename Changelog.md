@@ -6,6 +6,8 @@
   *  [HTL: variable names clash issue](https://github.com/DmytroTroynikov/aemtools/issues/42)
   *  [HTL: incorrect reference resolution for `data-sly-list`](https://github.com/DmytroTroynikov/aemtools/issues/41)
   *  [HTL: add icons for context objects](https://github.com/DmytroTroynikov/aemtools/issues/34)
+  *  [HTML: Unable to comment a block of code in html files](https://github.com/DmytroTroynikov/aemtools/issues/44)
+  *  [HTML: Documentation for HTL attributes](https://github.com/DmytroTroynikov/aemtools/issues/2)
 
 ### version 0.4
 
