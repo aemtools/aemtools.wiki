@@ -1,6 +1,10 @@
 
 ### next
 
+  *  [HTL: Reference for non-normalized getter method name is not resolved](https://github.com/DmytroTroynikov/aemtools/issues/52)
+
+### version 0.4.2
+
   *  [HTL: template resolution](https://github.com/DmytroTroynikov/aemtools/issues/10)
   *  [HTL: wrong reference injection for array like access](https://github.com/DmytroTroynikov/aemtools/issues/47)
   *  [HTL: variable names clash issue](https://github.com/DmytroTroynikov/aemtools/issues/42)
