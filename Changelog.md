@@ -1,7 +1,14 @@
 
-### next
+### next 
+
+### version 0.5 - 0.5.2
 
   *  [HTL: Reference for non-normalized getter method name is not resolved](https://github.com/DmytroTroynikov/aemtools/issues/52)
+  *  [HTL: Inspection: sly tag containing data-sly-unwrap attribute](https://github.com/DmytroTroynikov/aemtools/issues/32)
+  *  [HTL: data-sly-use smart completion](https://github.com/DmytroTroynikov/aemtools/issues/43)
+  *  [HTL: data-sly-include completion](https://github.com/DmytroTroynikov/aemtools/issues/29)
+  *  [HTL: data-sly-use: file reference resolution](https://github.com/DmytroTroynikov/aemtools/issues/54)
+  *  [HTL: Inject HTL only under jcr_root folder](https://github.com/DmytroTroynikov/aemtools/issues/51)
 
 ### version 0.4.2
 
