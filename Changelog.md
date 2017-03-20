@@ -1,7 +1,17 @@
 
-### next 
+### next
 
-### version 0.5 - 0.5.2
+  * Rename refactoring feature (TBD)
+
+### version 0.6
+
+  *  [HTL: data-sly-call completion](https://github.com/DmytroTroynikov/aemtools/issues/31)
+  *  [HTL: References: template parameters aren't resolved](https://github.com/DmytroTroynikov/aemtools/issues/57)
+  *  [HTL: Find usages doesn't find method references if they're referenced by short name](https://github.com/DmytroTroynikov/aemtools/issues/62)
+  *  [HTL: documentation for list&repeat iteration variables](https://github.com/DmytroTroynikov/aemtools/issues/60)
+  *  [HTL: Propose common variants for context objects](https://github.com/DmytroTroynikov/aemtools/issues/25)
+
+### version 0.5 - 0.5.3
 
   *  [HTL: Reference for non-normalized getter method name is not resolved](https://github.com/DmytroTroynikov/aemtools/issues/52)
   *  [HTL: Inspection: sly tag containing data-sly-unwrap attribute](https://github.com/DmytroTroynikov/aemtools/issues/32)
