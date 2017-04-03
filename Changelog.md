@@ -3,6 +3,15 @@
 
   * Rename refactoring feature (TBD)
 
+### version 0.6.1
+
+  *  [HTL: Inspection: data-sly-include unnecessary EL](https://github.com/DmytroTroynikov/aemtools/issues/65)
+  *  [HTL: data-sly-include resolve file name in EL](https://github.com/DmytroTroynikov/aemtools/issues/67)
+  *  [HTL: data-sly-use resolve file name in EL](https://github.com/DmytroTroynikov/aemtools/issues/68)
+  *  [HTL: Parser error on ternary operation with logical expression with more than 2 elements](https://github.com/DmytroTroynikov/aemtools/issues/64)
+  *  [HTL: Inspection: data-sly-use unnecessary EL](https://github.com/DmytroTroynikov/aemtools/issues/56)
+  *  [HTL: Context values completion doesn't work within an attribute](https://github.com/DmytroTroynikov/aemtools/issues/66)
+
 ### version 0.6
 
   *  [HTL: data-sly-call completion](https://github.com/DmytroTroynikov/aemtools/issues/31)
