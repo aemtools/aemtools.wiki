@@ -6,10 +6,10 @@
 
 After the project is cloned do the following:
 
-1. run `gradle generateLexerAndParser`
+1. run `gradle generateGrammar`
 2. run `gradle test` 
 
-Now all dependencies are fetched and if you run `gradle runIdea` task the new instance if IDEA with current version of plugin will be started.
+Now all dependencies are fetched and if you run `gradle runIde` task the new instance if IDEA with current version of plugin will be started.
 
 ## Git workflow:
 
