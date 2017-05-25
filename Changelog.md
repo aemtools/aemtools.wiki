@@ -1,7 +1,19 @@
 
 ### next
 
-  * Rename refactoring feature (TBD)
+### version 0.7
+
+ *  [HTL: Resolve component's properties](https://github.com/DmytroTroynikov/aemtools/issues/4)
+ *  [HTL: References to component's properties](https://github.com/DmytroTroynikov/aemtools/issues/90)
+ *  [HTL: data-sly-call resolve imported templates](https://github.com/DmytroTroynikov/aemtools/issues/69)
+ *  [IDE: completion for js.txt & css.txt](https://github.com/DmytroTroynikov/aemtools/issues/77)
+ *  [IDE: reference resolution for js.txt & css.txt](https://github.com/DmytroTroynikov/aemtools/issues/75)
+ *  [HTL: Add structure view](https://github.com/DmytroTroynikov/aemtools/issues/74)
+ *  [IDE: resolve OSGi configs (Felix)](https://github.com/DmytroTroynikov/aemtools/issues/76)
+ *  [HTL: data-sly-resource reference resolution](https://github.com/DmytroTroynikov/aemtools/issues/86)
+ *  [HTL: data-sly-resource completion](https://github.com/DmytroTroynikov/aemtools/issues/30)
+ *  [HTL: data-sly-resource quick doc action](https://github.com/DmytroTroynikov/aemtools/issues/87)
+ *  [HTL: improve word selection inside of Htl string literals](https://github.com/DmytroTroynikov/aemtools/issues/88)
 
 ### version 0.6.1
 
