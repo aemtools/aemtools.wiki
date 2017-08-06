@@ -1,5 +1,13 @@
 
-### next
+### version 0.8
+
+* [HTL/HTML: Rename refactoring](https://github.com/DmytroTroynikov/aemtools/issues/55)
+* [HTL: Improve completion relevance](https://github.com/DmytroTroynikov/aemtools/issues/59)
+* [HTL: highlight unused variables](https://github.com/DmytroTroynikov/aemtools/issues/55)
+* [IDE: Add Webstorm support](https://github.com/DmytroTroynikov/aemtools/issues/105)
+* [HTL: propose jsp files for data-sly-include](https://github.com/DmytroTroynikov/aemtools/issues/103)
+* [IDE: OSGi configurations for configuration factories aren't handled by plugin](https://github.com/DmytroTroynikov/aemtools/issues/95)
+* [HTML: Cannot resolve model class](https://github.com/DmytroTroynikov/aemtools/issues/96)
 
 ### version 0.7
 
