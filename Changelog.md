@@ -9,6 +9,7 @@
 * [HTL: propose jsp files for data-sly-include](https://github.com/DmytroTroynikov/aemtools/issues/103)
 * [IDE: OSGi configurations for configuration factories aren't handled by plugin](https://github.com/DmytroTroynikov/aemtools/issues/95)
 * [HTML: Cannot resolve model class](https://github.com/DmytroTroynikov/aemtools/issues/96)
+* [HTL: Incorrect grammar recognition within ternary operator](https://github.com/DmytroTroynikov/aemtools/issues/106)
 
 ### version 0.7
 
