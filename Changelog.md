@@ -1,5 +1,12 @@
 ### next
 
+### version 0.8.1
+
+* [IDE: make jcr_root directory configurable](https://github.com/DmytroTroynikov/aemtools/issues/115)
+* [HTL: quick fix action for unresolved variable](https://github.com/DmytroTroynikov/aemtools/issues/108)
+* [`WIP` HTL: improve completion for i18n expressions](https://github.com/DmytroTroynikov/aemtools/issues/111)
+* [HTL: Disable HTL features in non HTL files](https://github.com/DmytroTroynikov/aemtools/issues/117)
+
 ### version 0.8
 
 * [HTL/HTML: Rename refactoring](https://github.com/DmytroTroynikov/aemtools/issues/55)
