@@ -1,8 +1,8 @@
 # Prerequisites:
 
 1. JDK 8 (`JAVA_HOME` should point on JDK as it used in some tests)
-2. Gradle 3+
-3. Idea 2016.3+
+2. Gradle 4.2+
+3. Idea 2017+
 
 After the project is cloned do the following:
 
