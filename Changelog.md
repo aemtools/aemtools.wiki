@@ -1,5 +1,26 @@
 ### next
 
+### version 0.9
+
+ * [Inspections: AEM-1 & AEM-2](https://github.com/DmytroTroynikov/aemtools/issues/148)
+ * [Inspections: Unnecessary expression inspection](https://github.com/DmytroTroynikov/aemtools/issues/150)
+ * [IDE: resolve OSGi properties (Felix)](https://github.com/DmytroTroynikov/aemtools/issues/104)
+ * [IDE: "Associated OSGi service" gutter icon in OSGi configuration files](https://github.com/DmytroTroynikov/aemtools/issues/125)
+ * [HTL: data-sly-attribute with `style` and `on*` attributes inspection](https://github.com/DmytroTroynikov/aemtools/issues/107)
+ * [HTL: Highlight escape sequences in string literals](https://github.com/DmytroTroynikov/aemtools/issues/149)
+ * [IDE: HTML Markup Language Color Settings Page](https://github.com/DmytroTroynikov/aemtools/issues/134)
+ * [HTL: Add special highlighting for template parameters](https://github.com/DmytroTroynikov/aemtools/issues/126)
+ * [WIP: HTL: Smart completion for data-sly-list & data-sly-repeat](https://github.com/DmytroTroynikov/aemtools/issues/144)
+ * [WIP: HTL: improve completion for i18n expressions](https://github.com/DmytroTroynikov/aemtools/issues/111)
+ * [TODO: AEM General: advising x-cq-linkchecker attribute for 'a' HTML tag](https://github.com/DmytroTroynikov/aemtools/issues/124)
+ * [TODO: HTL: "Wrong quotes" annotation & quick fix](https://github.com/DmytroTroynikov/aemtools/issues/153)
+ * [HTL Syntax is highlighted inside commented-out code](https://github.com/DmytroTroynikov/aemtools/issues/147)
+ * [HTL: Logical operation is not parsed in options](https://github.com/DmytroTroynikov/aemtools/issues/130)
+ * [HTL: data-sly-use with parameters breaks type resolution](https://github.com/DmytroTroynikov/aemtools/issues/127)
+ * [TODO: Unsynchronized osgi configs when they removed](https://github.com/DmytroTroynikov/aemtools/issues/151)
+ * [common: add detekt code analyzer tool to the project](https://github.com/DmytroTroynikov/aemtools/issues/119)
+ * [common: update GrammarKit version](https://github.com/DmytroTroynikov/aemtools/issues/110)
+
 ### version 0.8.1
 
 * [IDE: make jcr_root directory configurable](https://github.com/DmytroTroynikov/aemtools/issues/115)
