@@ -1,15 +1,22 @@
 # Prerequisites:
 
 1. JDK 8 (`JAVA_HOME` should point on JDK as it used in some tests)
-2. Gradle 4.2+
-3. Idea 2017+
+2. Gradle 4.6
+3. Idea 2018.1.3
 
 After the project is cloned do the following:
 
-1. run `gradle generateGrammar`
-2. run `gradle test` 
+1. run `gradlew generateGrammar`
+2. run `gradlew test` 
 
 Now all dependencies are fetched and if you run `gradle runIde` task the new instance if IDEA with current version of plugin will be started.
+
+To produce plugin artifact execute:
+
+```
+gradlew buildPlugin
+```
+The artifact will be available in `aem-intellij-core/build/distributions` directory.
 
 ## Git workflow:
 
@@ -21,3 +28,6 @@ Now all dependencies are fetched and if you run `gradle runIde` task the new ins
    * Branch name: `<ticket number>_<ticket description delimited with underscores>` (e.g. `6_htl_resolve_iteration_variables`)
    * Commit name: `#<ticket number> <description>` (e.g. `"#6 added tests"`)
 
+## Working on windows
+
+Currently, gradle build command has grown longer than windows OS allows, in order to address that additional windows specific configuration has been added ([commit](https://github.com/aemtools/aemtools/commit/62993f90fae02b6bdf76a1d522f0d8c1a8ec9404))
