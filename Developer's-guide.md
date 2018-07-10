@@ -1,13 +1,15 @@
 # Prerequisites:
 
 1. JDK 8 (`JAVA_HOME` should point on JDK as it used in some tests)
-2. Gradle 4.6
-3. Idea 2018.1.3
+2. Gradle 4.8.1 (`optional` as the project uses gradle wrapper)
+3. Idea 2018.1.5
 
-After the project is cloned do the following:
+After the project is cloned execute following command:
 
-1. run `gradlew generateGrammar`
-2. run `gradlew test` 
+```bash
+gradlew test
+./gradlew test # for linux
+```
 
 Now all dependencies are fetched and if you run `gradle runIde` task the new instance if IDEA with current version of plugin will be started.
 
